@@ -1,0 +1,88 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #222222;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  scroll-margin-top: 72px;
+}
+
+/* Brand colors and buttons */
+.text-brand {
+  color: #e67e22;
+}
+
+.btn-brand {
+  background-color: #e67e22;
+  border-color: #e67e22;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-brand:hover {
+  background-color: #cf6d17;
+  border-color: #cf6d17;
+  color: #ffffff;
+}
+
+.btn-outline-brand {
+  border-color: #e67e22;
+  color: #e67e22;
+  font-weight: 600;
+}
+
+.btn-outline-brand:hover {
+  background-color: #e67e22;
+  border-color: #e67e22;
+  color: #ffffff;
+}
+
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.nav-link:hover {
+  color: #e67e22;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.footer-links a,
+.footer-link {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.footer-links a:hover,
+.footer-link:hover {
+  color: #f59e0b;
+}
+
+
+@media (max-width: 991.98px) {
+  .nav-menu {
+    display: none;
+    width: 100%;
+    padding: 16px 0 8px;
+  }
+
+  .nav-toggle:checked ~ .nav-menu {
+    display: block;
+  }
+
+  .nav-menu .nav-item {
+    padding: 4px 0;
+  }
+}
